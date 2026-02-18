@@ -1,8 +1,8 @@
-# AegisScan – CLI-Based Web Application Security Analyzer
+# AccuScan – CLI-Based Web Application Security Analyzer
 
 ## 1. Overview
 
-**AegisScan** is a state-of-the-art command-line tool designed to automate the detection of critical web application vulnerabilities. Focused on identifying SQL Injection (SQLi), Cross-Site Scripting (XSS), and Cross-Site Request Forgery (CSRF) weaknesses, AegisScan provides an efficient, lightweight, and highly integrable solution for security professionals, developers, and DevSecOps teams. By leveraging a minimal tech stack and robust scripting, the tool is optimized for rapid vulnerability detection and seamless CI/CD integration.
+**AccuScan** is a state-of-the-art command-line tool designed to automate the detection of critical web application vulnerabilities. Focused on identifying SQL Injection (SQLi), Cross-Site Scripting (XSS), and Cross-Site Request Forgery (CSRF) weaknesses, AccuScan provides an efficient, lightweight, and highly integrable solution for security professionals, developers, and DevSecOps teams. By leveraging a minimal tech stack and robust scripting, the tool is optimized for rapid vulnerability detection and seamless CI/CD integration.
 
 ---
 
@@ -22,7 +22,7 @@
 ### 2.2 File Structure
 
 ```
-/aegisscan
+/accuscan
 |-- scanner/
 |   |-- __init__.py          # Module initialization
 |   |-- sql_injection.py     # SQLi detection module
@@ -50,7 +50,7 @@ This lean structure minimizes overhead while ensuring scalability and ease of ma
 ### 3.1 CLI Design & User Experience
 
 - **Command-Line Interface:**  
-  AegisScan is entirely CLI-based, ensuring rapid execution and easy integration into scripting and automation workflows.
+  AccuScan is entirely CLI-based, ensuring rapid execution and easy integration into scripting and automation workflows.
 - **Input Parameters:**  
   - **Target URL:** Accepts a URL (`-u` or `--url`) to scan.
   - **Scan Depth:** Configurable depth (`--depth`) to control the extent of vulnerability analysis.
@@ -83,7 +83,7 @@ This lean structure minimizes overhead while ensuring scalability and ease of ma
 ### 3.4 Automation & CI/CD Integration
 
 - **Seamless CI/CD Integration:**  
-  AegisScan is designed to be integrated within CI/CD pipelines, automatically executing security scans on code commits, pull requests, and deployments.
+  AccuScan is designed to be integrated within CI/CD pipelines, automatically executing security scans on code commits, pull requests, and deployments.
 - **Automation Scripts:**  
   Custom scripts and configurations are provided for GitHub Actions, Jenkins, and GitLab CI/CD, enabling automated security checks and artifact generation.
 - **Exit Codes & Reporting:**  
@@ -137,10 +137,10 @@ This lean structure minimizes overhead while ensuring scalability and ease of ma
 
 ## 6. Conclusion
 
-AegisScan is poised to become a critical tool for automated web application security testing, providing comprehensive coverage for key vulnerabilities while ensuring ease of integration and high performance. With its robust CLI architecture and focused vulnerability modules, AegisScan empowers teams to proactively identify and remediate security risks, ensuring a safer web environment.
+AccuScan is poised to become a critical tool for automated web application security testing, providing comprehensive coverage for key vulnerabilities while ensuring ease of integration and high performance. With its robust CLI architecture and focused vulnerability modules, AccuScan empowers teams to proactively identify and remediate security risks, ensuring a safer web environment.
 
 ---
 
-This PRD outlines the vision, architecture, and roadmap for AegisScan and is designed to meet the needs of modern security workflows. It provides a clear framework for development and future expansion while maintaining a focus on performance and user-centric design.
+This PRD outlines the vision, architecture, and roadmap for AccuScan and is designed to meet the needs of modern security workflows. It provides a clear framework for development and future expansion while maintaining a focus on performance and user-centric design.
 
 ---

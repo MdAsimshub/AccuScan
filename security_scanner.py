@@ -139,7 +139,7 @@ def run_scan_tool(scanner, progress_handler, result_queue):
             results = scanner.run_scan()
         elif isinstance(scanner, XSSScanner):
             results = scanner.scan_target()
-        elif isinstance(scanner, CSRFScanner):  # Changed from CSRFAnalyzer to CSRFScanner
+        elif isinstance(scanner, CSRFScanner):  # Changed from CSRFScanner to CSRFScanner
             results = scanner.scan()
         else:
             results = None
@@ -487,7 +487,7 @@ def run_scan(choice, target):
         scanner = {
             '1': SQLiScanner,
             '2': XSSScanner,
-            '3': CSRFAnalyzer,
+            '3': CSRFScanner,
             '4': None
         }[choice]
         
@@ -526,7 +526,7 @@ def show_about():
     print("""AccuScan v0.1.0
 A CLI-based web application security analyzer
 Designed for detecting SQLi, XSS, and CSRF vulnerabilities
-Developed by Aditya Pandey & Masood Aslam""")
+Developed by Mohammad Asim & Maehal""")
     input("\nPress Enter to return...")
 
 def get_target_url():
@@ -555,9 +555,32 @@ def display_results(results):
             print(f"[{vuln['severity']}] {vuln['type']}: {vuln['details']}")
 
 def run_all_scans(target):
-    scanners = [SQLiScanner, XSSScanner, CSRFAnalyzer]
-    for scanner in scanners:
-        run_scan(scanner(target))
+    print("\n🚀 Running all scans...\n")
+
+    scan_map = {
+        '1': SQLiScanner,
+        '2': XSSScanner,
+        '3': CSRFScanner
+    }
+
+    for choice, scanner_class in scan_map.items():
+        try:
+            print(f"\nStarting {scanner_class.__name__} scan...")
+            
+            if scanner_class == SQLiScanner:
+                scanner = scanner_class(target, ProgressHandler())
+                results = scanner.run_scan()
+            elif scanner_class == XSSScanner:
+                scanner = scanner_class(target)
+                results = scanner.run_scan()
+            elif scanner_class == CSRFScanner:
+                scanner = scanner_class(target, progress_handler=ProgressHandler())
+                results = scanner.scan()
+            
+            display_results(results)
+
+        except Exception as e:
+            print(f"❌ {scanner_class.__name__} failed: {str(e)}")
 
 if __name__ == "__main__":
     main()

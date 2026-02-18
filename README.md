@@ -1,17 +1,17 @@
 <div align="center">
 
-# AegisScan 🔒
+# AccuScan 🔒
 
 
 [![Python Version](https://img.shields.io/badge/python-3.8%2B-blue.svg)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Maintained](https://img.shields.io/badge/maintained-yes-brightgreen.svg)](https://github.com/yourusername/aegisscan)
-[![Security Scanner](https://img.shields.io/badge/security-scanner-red.svg)](https://github.com/yourusername/aegisscan)
+[![Maintained](https://img.shields.io/badge/maintained-yes-brightgreen.svg)](https://github.com/yourusername/accuscan)
+[![Security Scanner](https://img.shields.io/badge/security-scanner-red.svg)](https://github.com/yourusername/accuscan)
 [![Published](https://img.shields.io/badge/Published-MAT%20Journal-blue.svg)](https://matjournals.net/engineering/index.php/JIBDSN/article/view/1533)
 
 **A powerful CLI-based web application security analyzer for detecting critical vulnerabilities**
 
-*Developed by Aditya Pandey & Masood Aslam*
+*Developed by Mohammad Asim & Mehal*
 
 📄 **[Published in Journal of IoT-based Distributed Sensor Networks](https://matjournals.net/engineering/index.php/JIBDSN/article/view/1533)**
 
@@ -23,19 +23,19 @@
 
 ## 📄 Publication
 
-**AegisScan** has been officially published in the **Journal of IoT-based Distributed Sensor Networks** (e-ISSN: 3048-9202):
+**AccuScan** has been officially published in the **Journal of IoT-based Distributed Sensor Networks** (e-ISSN: 3048-9202):
 
-> **Aditya Pandey, Masood Aslam, and Shivam Tiwari.** "AegisScan: Command Line Interface Based Security Analyzer for Detecting Critical Web Vulnerabilities." *Journal of IoT-based Distributed Sensor Networks*, vol. 2, no. 1, March 2025.
+> **Mohammad Asim, Mehal, and Shivam Tiwari.** "AccuScan: Command Line Interface Based Security Analyzer for Detecting Critical Web Vulnerabilities." *Journal of IoT-based Distributed Sensor Networks*, vol. 2, no. 1, March 2025.
 
 📖 **Read the full paper**: [https://matjournals.net/engineering/index.php/JIBDSN/article/view/1533](https://matjournals.net/engineering/index.php/JIBDSN/article/view/1533)
 
-**Abstract**: AegisScan is a comprehensive CLI tool designed to automate the detection of critical web application vulnerabilities, including SQL Injection, XSS, and CSRF. The tool provides an automated, lightweight, and scalable security scanning solution tailored for modern web applications with seamless CI/CD integration.
+**Abstract**: AccuScan is a comprehensive CLI tool designed to automate the detection of critical web application vulnerabilities, including SQL Injection, XSS, and CSRF. The tool provides an automated, lightweight, and scalable security scanning solution tailored for modern web applications with seamless CI/CD integration.
 
 ---
 
 ## 📋 Overview
 
-**AegisScan** automates the detection of critical web application vulnerabilities (SQLi, XSS, CSRF) through an intuitive command-line interface. Designed for security professionals, penetration testers, and DevSecOps teams, it integrates industry-standard tools (SQLMap, XSStrike) with custom scanning engines to deliver comprehensive security assessments.
+**AccuScan** automates the detection of critical web application vulnerabilities (SQLi, XSS, CSRF) through an intuitive command-line interface. Designed for security professionals, penetration testers, and DevSecOps teams, it integrates industry-standard tools (SQLMap, XSStrike) with custom scanning engines to deliver comprehensive security assessments.
 
 **Key Highlights:**
 - 🎯 Detects SQLi, XSS, and CSRF vulnerabilities
@@ -69,8 +69,8 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/aegisscan.git
-cd aegisscan
+git clone https://github.com/yourusername/accuscan.git
+cd accuscan
 
 # Create and activate virtual environment
 python -m venv .venv
@@ -84,7 +84,7 @@ source .venv/bin/activate
 # Install dependencies
 pip install -r requirements.txt
 
-# Install AegisScan as a package
+# Install AccuScan as a package
 pip install .
 
 # Initialize submodules (if using external tools as submodules)
@@ -113,8 +113,8 @@ pip install -r requirements.txt
 ### Verifying Installation
 
 ```bash
-# Check if AegisScan is installed correctly
-aegisscan --version
+# Check if AccuScan is installed correctly
+accuscan --version
 
 # Verify external tools
 sqlmap --version
@@ -124,18 +124,18 @@ sqlmap --version
 
 ## 💻 Usage
 
-AegisScan supports two modes of operation: **Interactive Mode** and **Command-Line Mode**.
+AccuScan supports two modes of operation: **Interactive Mode** and **Command-Line Mode**.
 
 ### Interactive Mode
 
-Simply run AegisScan without arguments to launch the interactive menu:
+Simply run AccuScan without arguments to launch the interactive menu:
 
 ```bash
 python security_scanner.py
 ```
 
 **Interactive Menu Flow:**
-1. **About AegisScan** - Learn about the tool and its capabilities
+1. **About AccuScan** - Learn about the tool and its capabilities
 2. **Set Target for Scanning** - Enter target URL and select scan types
 3. **Run Scans** - Choose from SQLi, XSS, CSRF, or run all scans
 4. **View Results** - Real-time scanning progress and detailed reports
@@ -146,18 +146,18 @@ For automation and CI/CD integration:
 
 ```bash
 # Run all scans on a target
-aegisscan -u "https://example.com" --all
+accuscan -u "https://example.com" --all
 
 # Run specific scan types
-aegisscan -u "https://example.com" --sqlmap
-aegisscan -u "https://example.com" --xss
-aegisscan -u "https://example.com" --csrf
+accuscan -u "https://example.com" --sqlmap
+accuscan -u "https://example.com" --xss
+accuscan -u "https://example.com" --csrf
 
 # Customize scan depth and output
-aegisscan -u "https://example.com" --all --depth 5 -f html -o security_report.html
+accuscan -u "https://example.com" --all --depth 5 -f html -o security_report.html
 
 # Run specific scans with JSON output
-aegisscan -u "https://example.com" --sqlmap --xss --format json --output results.json
+accuscan -u "https://example.com" --sqlmap --xss --format json --output results.json
 ```
 
 ### Command-Line Options
@@ -179,7 +179,7 @@ aegisscan -u "https://example.com" --sqlmap --xss --format json --output results
 ## 📁 Project Structure
 
 ```
-aegisscan/
+accuscan/
 │
 ├── scanner/                    # Core scanning modules
 │   ├── __init__.py            # Package initialization
@@ -257,7 +257,7 @@ jobs:
 
       - name: Run Security Scanner
         run: |
-          aegisscan -u "${{ secrets.TARGET_URL }}" --all --format json --output security-report.json
+          accuscan -u "${{ secrets.TARGET_URL }}" --all --format json --output security-report.json
 
       - name: Upload Report
         uses: actions/upload-artifact@v3
@@ -273,19 +273,19 @@ jobs:
 ### Console Output
 
 ```bash
- █████╗ ███████╗ ██████╗ ██╗███████╗███████╗ ██████╗ █████╗ ███╗   ██╗
-██╔══██╗██╔════╝██╔════╝ ██║██╔════╝██╔════╝██╔════╝██╔══██╗████╗  ██║
-███████║█████╗  ██║  ███╗██║███████╗███████╗██║     ███████║██╔██╗ ██║
-██╔══██║██╔══╝  ██║   ██║██║╚════██║╚════██║██║     ██╔══██║██║╚██╗██║
-██║  ██║███████╗╚██████╔╝██║███████║███████║╚██████╗██║  ██║██║ ╚████║
-╚═╝  ╚═╝╚══════╝ ╚═════╝ ╚═╝╚══════╝╚══════╝ ╚═════╝╚═╝  ╚═╝╚═╝  ╚═══╝
--------------------By Aditya Pandey & Masood Aslam--------------------
+ █████╗  ██████╗ ██████╗██╗   ██╗███████╗ ██████╗ █████╗ ███╗   ██╗
+██╔══██╗██╔════╝██╔════╝██║   ██║██╔════╝██╔════╝██╔══██╗████╗  ██║
+███████║██║     ██║     ██║   ██║███████╗██║     ███████║██╔██╗ ██║
+██╔══██║██║     ██║     ██║   ██║╚════██║██║     ██╔══██║██║╚██╗██║
+██║  ██║╚██████╗╚██████╗████████║███████║╚██████╗██║  ██║██║ ╚████║
+╚═╝  ╚═╝ ╚═════╝ ╚═════╝ ╚══════╝╚══════╝ ╚═════╝╚═╝  ╚═╝╚═╝  ╚═══╝
+-------------------By Mohammad Asim & Mehal--------------------
 
-AegisScan - Web Application Security Analyzer v0.1.0
+AccuScan - Web Application Security Analyzer v0.1.0
 
 
-AegisScan Interactive Mode
-1. About AegisScan
+AccuScan Interactive Mode
+1. About AccuScan
 2. Set Target for Scanning
 3. Exit
 
@@ -299,13 +299,13 @@ Enter target URL: http://testphp.vulnweb.com/
 Target set to: http://testphp.vulnweb.com/
 Press Enter to continue...
 
- █████╗ ███████╗ ██████╗ ██╗███████╗███████╗ ██████╗ █████╗ ███╗   ██╗
-██╔══██╗██╔════╝██╔════╝ ██║██╔════╝██╔════╝██╔════╝██╔══██╗████╗  ██║
-███████║█████╗  ██║  ███╗██║███████╗███████╗██║     ███████║██╔██╗ ██║
-██╔══██║██╔══╝  ██║   ██║██║╚════██║╚════██║██║     ██╔══██║██║╚██╗██║
-██║  ██║███████╗╚██████╔╝██║███████║███████║╚██████╗██║  ██║██║ ╚████║
-╚═╝  ╚═╝╚══════╝ ╚═════╝ ╚═╝╚══════╝╚══════╝ ╚═════╝╚═╝  ╚═╝╚═╝  ╚═══╝
--------------------By Aditya Pandey & Masood Aslam--------------------
+ █████╗  ██████╗ ██████╗██╗   ██╗███████╗ ██████╗ █████╗ ███╗   ██╗
+██╔══██╗██╔════╝██╔════╝██║   ██║██╔════╝██╔════╝██╔══██╗████╗  ██║
+███████║██║     ██║     ██║   ██║███████╗██║     ███████║██╔██╗ ██║
+██╔══██║██║     ██║     ██║   ██║╚════██║██║     ██╔══██║██║╚██╗██║
+██║  ██║╚██████╗╚██████╗████████║███████║╚██████╗██║  ██║██║ ╚████║
+╚═╝  ╚═╝ ╚═════╝ ╚═════╝ ╚══════╝╚══════╝ ╚═════╝╚═╝  ╚═╝╚═╝  ╚═══╝
+-------------------By Mohammad Asim & Mehal--------------------
 
 Active Target: http://testphp.vulnweb.com/
 ================================================================================
@@ -529,7 +529,7 @@ By Severity:
 
 ## 🧪 Testing
 
-AegisScan is designed to be tested against intentionally vulnerable web applications:
+AccuScan is designed to be tested against intentionally vulnerable web applications:
 
 ### Recommended Test Targets
 
@@ -583,8 +583,8 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ```bash
 # Clone and setup development environment
-git clone https://github.com/yourusername/aegisscan.git
-cd aegisscan
+git clone https://github.com/yourusername/accuscan.git
+cd accuscan
 python -m venv .venv
 source .venv/bin/activate  # or .\.venv\Scripts\activate on Windows
 pip install -r requirements.txt
@@ -603,21 +603,12 @@ pip install -e .  # Install in editable mode
 
 ## ⚖️ Legal Disclaimer
 
-**AegisScan is designed for legitimate security testing purposes only.**
+**AccuScan is designed for legitimate security testing purposes only.**
 
 - Only use this tool on applications you own or have explicit written permission to test
 - Unauthorized security testing is illegal and may violate laws such as the Computer Fraud and Abuse Act (CFAA)
 - The developers assume no liability and are not responsible for any misuse or damage caused by this tool
 - Always comply with your local laws and regulations
-
----
-
-## 👥 Authors
-
-**Developed by:**
-- **Aditya Pandey** - Lead Developer & Security Researcher | Sharda University
-- **Masood Aslam** - Co-Developer & Security Researcher | Sharda University
-- **Shivam Tiwari** - Academic Supervisor & Mentor | Assistant Professor, Sharda University
 
 ---
 
@@ -634,7 +625,7 @@ pip install -e .  # Install in editable mode
 
 For issues, questions, or suggestions:
 
-- **Issues**: [GitHub Issues](https://github.com/yourusername/aegisscan/issues)
+- **Issues**: [GitHub Issues](https://github.com/yourusername/accuscan/issues)
 - **Email**: adpandeyindia1@gmail.com
 - **Documentation**: See [PRD.md](PRD.md) and [DevelopmentWalkthrough.md](DevelopmentWalkthrough.md)
 
@@ -642,7 +633,7 @@ For issues, questions, or suggestions:
 
 <div align="center">
 
-**⭐ If you find AegisScan useful, please consider giving it a star! ⭐**
+**⭐ If you find AccuScan useful, please consider giving it a star! ⭐**
 
 Made with ❤️ for the security community
 

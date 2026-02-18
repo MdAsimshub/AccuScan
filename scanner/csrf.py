@@ -44,7 +44,7 @@ class CSRFScanner:
         
         # User agent for requests
         self.headers = {
-            'User-Agent': 'AegisScan CSRF Scanner/1.0',
+            'User-Agent': 'AccuScan CSRF Scanner/1.0',
             'Accept': 'text/html,application/xhtml+xml,application/xml',
             'Accept-Language': 'en-US,en;q=0.9',
         }

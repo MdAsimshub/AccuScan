@@ -54,7 +54,7 @@ class ReportGenerator:
     def _generate_txt_report(self, output_file):
         """Generate a plain text security report"""
         with open(output_file, 'w') as f:
-            f.write(f"AegisScan Security Report\n")
+            f.write(f"AccuScan Security Report\n")
             f.write(f"========================\n\n")
             f.write(f"Target: {self.target_url}\n")
             f.write(f"Scan Date: {self.timestamp}\n")
@@ -79,7 +79,7 @@ class ReportGenerator:
         html_content = f"""<!DOCTYPE html>
 <html>
 <head>
-    <title>AegisScan Security Report</title>
+    <title>AccuScan Security Report</title>
     <style>
         body {{ font-family: Arial, sans-serif; margin: 20px; }}
         h1, h2, h3 {{ color: #333; }}
@@ -99,7 +99,7 @@ class ReportGenerator:
 <body>
     <div class="container">
         <div class="header">
-            <h1>AegisScan Security Report</h1>
+            <h1>AccuScan Security Report</h1>
             <p><strong>Target:</strong> {self.target_url}</p>
             <p><strong>Scan Date:</strong> {self.timestamp}</p>
             <p><strong>Scan Types:</strong> {', '.join(self.scan_results.keys())}</p>

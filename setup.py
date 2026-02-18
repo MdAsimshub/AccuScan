@@ -1,7 +1,7 @@
 from setuptools import setup, find_packages # type: ignore
 
 setup(
-    name="aegisscan",
+    name="accuscan",
     version="0.1.0",
     packages=find_packages(),
     install_requires=[
@@ -11,7 +11,7 @@ setup(
     ],
     entry_points={
         'console_scripts': [
-            'aegisscan=security_scanner:main',
+            'accuscan=security_scanner:main',
         ],
     },
 ) 
